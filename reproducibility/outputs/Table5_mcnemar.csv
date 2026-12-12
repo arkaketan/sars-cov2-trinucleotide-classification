@@ -1,0 +1,19 @@
+Dataset,Descriptor,A,B,only_A_correct,only_B_correct,p,significant_bonferroni
+3-class,Trinucleotide,Random Forest,Naive Bayes,32,3,2.2137401230888635e-06,True
+3-class,Trinucleotide,Random Forest,Extra Trees,1,2,1.0,False
+3-class,Trinucleotide,Naive Bayes,Extra Trees,2,32,6.576869920648128e-07,True
+3-class,Tandem repeat,Random Forest,Naive Bayes,31,6,7.960847730812074e-05,True
+3-class,Tandem repeat,Random Forest,Extra Trees,2,1,1.0,False
+3-class,Tandem repeat,Naive Bayes,Extra Trees,5,29,7.997751280618724e-05,True
+3-class,Combined 70-D,Random Forest,Naive Bayes,24,4,0.0003298385207779936,True
+3-class,Combined 70-D,Random Forest,Extra Trees,2,3,1.0,False
+3-class,Combined 70-D,Naive Bayes,Extra Trees,1,22,3.0421456547338772e-05,True
+5-class,Trinucleotide,Random Forest,Naive Bayes,78,1,1.2237811471935489e-17,True
+5-class,Trinucleotide,Random Forest,Extra Trees,1,0,1.0,False
+5-class,Trinucleotide,Naive Bayes,Extra Trees,1,77,2.0297513132807648e-17,True
+5-class,Tandem repeat,Random Forest,Naive Bayes,3,1,0.6170750774519739,False
+5-class,Tandem repeat,Random Forest,Extra Trees,1,1,0.47950012218695337,False
+5-class,Tandem repeat,Naive Bayes,Extra Trees,1,3,0.6170750774519739,False
+5-class,Combined 70-D,Random Forest,Naive Bayes,68,1,1.934616403947552e-15,True
+5-class,Combined 70-D,Random Forest,Extra Trees,0,3,0.24821307898992026,False
+5-class,Combined 70-D,Naive Bayes,Extra Trees,1,71,4.232136617425736e-16,True
