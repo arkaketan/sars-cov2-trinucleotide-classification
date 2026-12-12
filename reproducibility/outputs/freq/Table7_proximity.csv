@@ -1,0 +1,6 @@
+True_variant,Top_match,Ensemble_p,Mahal_to_true_class,LedoitWolf_Mu,Novelty_score,Ratio_d2_over_d1,Recombinant_flag
+Delta,Delta,0.88,12.83,,0.005,2.57,False
+Mu,Mu,0.835,2.47,4.3,-0.188,673.86,False
+Omicron,Omicron,1.0,5.79,,0.115,5.0,False
+Alpha,Alpha,0.97,8.35,,0.089,2.66,False
+Beta,Beta,0.91,9.41,,0.135,1.8,False
