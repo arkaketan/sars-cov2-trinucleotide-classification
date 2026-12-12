@@ -1,0 +1,8 @@
+# GISAID EPI_ISL accession numbers - NOT YET RECORDED
+#
+# The three-class feature tables (data/Combined_3class_Codon.csv, 558 genomes: Delta 250, Mu 58, Omicron 250) contain
+# 408 genomes that are the NCBI genomes of the five-class set (200 Delta, 8 Mu, 200 Omicron; accessions in NCBI_accessions.txt)
+# and 150 genomes (50 each of Delta, Mu and Omicron; rows 0-149 of the three-class tables) that are not among them and are described as GISAID-derived.
+# Their EPI_ISL identifiers were not stored with the data, so this list cannot be reconstructed from the repository.
+# The authors will add the EPI_ISL identifiers here (sharing identifiers is permitted under the GISAID Data Access Agreement;
+# sequences themselves must not be redistributed). Until then the three-class results can be reproduced from the feature tables only.
